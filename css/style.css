@@ -1,0 +1,345 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(255, 255, 237);
+    color: black;
+    font-size: 20px;
+}
+
+nav{
+    border: 1px dashed black;
+    align-items: center;
+    text-align: center;
+
+}
+
+.pageTitle {
+    text-align: center;
+    text-shadow: 2px 2px rgb(147, 255, 126);
+    padding: 20px;
+}
+
+.sectionTitle {
+    text-align: center;
+    text-shadow: 2px 2px rgb(147, 255, 126);
+    padding: 20px;
+}
+
+.sectionHeader {
+    text-align: center;
+    text-shadow: 2px 2px rgb(147, 255, 126);
+
+}
+
+.homeSection{
+
+    margin-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 20px;
+    border: 2px solid black;
+    border-style:ridge;
+}
+
+.descriptionText{
+    text-align: center;
+    width: 50%;
+}
+
+.homeSection h2{
+    text-align: center;
+    padding: 20px;
+    border: 3px groove black;
+    border-style:dotted;
+    background-color: rgb(147, 255, 126);
+}
+
+
+#plantTypeContainerInputSectionContainer {
+    display: grid;
+    
+    grid-template-columns: repeat(10, 2fr);
+    justify-items: center;
+    
+    /* gap: 5px; */
+
+    width: fit-content;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 5px;
+
+    /* border: 1px solid black; */
+    
+}
+
+.plantTypeContainerInputSection {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* width: 150px; */
+    box-sizing: border-box;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    margin-top: 10px;
+    border: 1px dashed black;
+}
+
+.plantContainerIcon {
+    width: 75px;
+    height: 50px;
+    object-fit: cover;
+    margin: auto;
+    border: 1px solid black;
+
+}
+
+#plantSearch{
+    padding-left: 20px;
+    padding-bottom: 20px;
+
+    border: 1px dashed black;
+}
+
+.plantImage img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+
+    border: 20px dashed black;
+}
+
+.plantInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer{
+    text-align: center;
+}
+
+#upcomingEventSectionContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+}
+
+.upcomingEventSection {
+    padding: 20px;
+    border: 2px dashed black;
+    text-align: center;
+
+}
+
+#teamMemberSectionContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.teamMemberSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.teamMemberSection img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+
+.plantSectionContainer {
+    display: grid;
+    align-items: center;
+    gap: 20px;
+}
+
+.plantSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 2px dashed black
+}
+.plantSection img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+
+
+#communityInitiativeContainer{
+    display: grid;
+    gap: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.communityInitiativeSection{
+    border: 2px groove black;
+
+}
+.communityInitiativeSection{
+   
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.communityInitiativeSection h3{
+   
+    text-align: center;
+}
+.communityInitiativeSection h4{
+   
+    text-align: center;
+}
+
+
+#eventSectionContainer{
+    display: grid;
+    gap: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.eventSection {
+    padding: 20px;
+    border: 2px solid black;
+}
+
+
+#inquiryTextBox{
+    width: 400px;
+    height: 200px;
+}
+
+.descriptionSection{
+    /* width: 50%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+@media (max-width: 1280px) {
+
+
+
+}
+
+
+@media (max-width: 768px) {
+
+    .descriptionText{
+        text-align: center;
+        width: 75%;
+    }
+
+    #plantSearch{
+        margin-left: 50px;
+    }
+    #resourcesPlantSectionContainer {
+        margin-left: 30px;
+    }
+    #resourcesPlantSectionContainer {
+        max-width: 600px;
+    }
+
+    #teamMemberSectionContainer {
+        text-align: center;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #dimensionsFieldset {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .plantSection {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #upcomingEventSectionContainer {
+        text-align: center;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #calculateButtonSection{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    #calculateResultText{
+        text-align: center;
+    }
+}
+
+
+
+@media (max-width: 375px) {
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    p {
+        text-align: center;
+    }
+    h2 {
+        text-align: center;
+    }
+    
+    h3 {
+        text-align: center;
+    }  
+
+    #resourcesPlantSectionContainer {
+        margin-left: -12px;
+        max-width: 300px;
+    }
+
+    #inquiryTextBox {
+        width: 300px;
+    }
+
+    #lastNameTextInput {
+        margin-top: 17px;
+        margin-left: 9px;
+
+    }
+
+    #registrationFormCompleteSection {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+
+
+    #plantTypeContainerInputSectionContainer {
+    grid-template-columns: repeat(3, 100px);
+
+    /* border: 1px solid black; */
+    
+    }
+
+    
+}

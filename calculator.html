@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav id="navBarContainer"></nav>
+        <h1 class="pageTitle">Soil Volume Calculator</h1>
+        <article class="descriptionSection">
+            <p class="descriptionText">Utilize this tool in order to figure out the exact soil volume you need for your plants setup.</p>
+        </article>
+    </header>
+
+    <main>
+        <section id="soilVolumeCalculator">
+            <fieldset id="dimensionsFieldset">
+            <legend>Dimensions</legend>
+                <label for="lengthInput">Length*</label>
+                <input type="text" id="lengthInput" minlength="1" required>
+    
+                <label for="widthInput">Width*</label>
+                <input type="text" id="widthInput" minlength="1" required>
+
+                <label for="heightInput">Height*</label>
+                <input type="text" id="heightInput" minlength="1" required>
+            </fieldset>
+        </section>
+
+        <br>
+        <section id="calculateButtonSection">
+            <button id="calculateButton">Calculate</button>
+        </section>
+        <section id="calculateResultText">
+            <!-- <p>Your soil volume is: <strong>100 pounds</strong></p> -->
+        </section>
+         </fieldset>
+    </main>
+
+    <footer id="footerContainer"></footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

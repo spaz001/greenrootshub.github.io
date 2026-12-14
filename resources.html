@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <title>GreenRoots Hub</title>
+</head>
+<body>
+    <header>
+        <nav id="navBarContainer"></nav>
+        <h1 class="pageTitle">Resources</h1>
+        <article class="descriptionSection">
+                <p class="descriptionText">Use this tool in order to search for plants that fit your setup.</p>
+        </article>
+    </header>
+
+    <main id="resourcesMain">
+        <section id="plantSearch">
+            <section id="plantSearchForm">
+                <h2 class="sectionTitle">Plant Search Tool</h2>
+                <br><br>
+
+                <label for="difficultyLevelInput">Difficulty</label>
+                <select name="difficultyLevelInput" id="difficultyLevelInput">
+                    <option label="Beginner" value="beginner">Beginner</option>
+                    <option label="Moderate" value="moderate">Moderate</option>
+                    <option label="Expert" value="expert">Expert</option>
+                </select>
+
+                <br><br>
+
+                <p>Container Type<p>
+                <section id ="plantTypeContainerInputSectionContainer">
+                </section>
+
+                <br>
+
+                <label for="sunlightLevelInput">Sunlight (0-5): </label>
+                <input type="text" name="sunlightLevelInput" id="sunlightLevelInput">
+     
+                <br><br>
+                <button id="plantSearchButton">Search</button>
+            </section>
+
+
+            <h3 id="resultsCountText" class="sectionHeader"></h3>
+
+            <section class="plantSectionContainer" id="resourcesPlantSectionContainer">      
+            </section>
+        </section>
+    </main> 
+    
+    <footer id="footerContainer"></footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+
+</html>

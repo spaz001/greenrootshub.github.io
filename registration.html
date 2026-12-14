@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>GreenRoots Hub</title>
+</head>
+<body>
+    <header>
+        <nav id="navBarContainer"></nav>
+        <h1 class="pageTitle">Registration</h1>
+        <article class="descriptionSection">
+                <p class="descriptionText">Interested in joining GreenRoots and subscribing to our newsletter? Fill out your information below!</p>
+        </article>
+    </header>
+
+    <main>
+        <form action="#" method="get">
+            <section id="customerInfo">
+                <h2 class="sectionHeader">Contact Info</h2>
+                <fieldset id="nameTextInputFieldset">
+                    <label for="firstNameTextInput">First Name*</label>
+                    <input type="text" id="firstNameTextInput" minlength="1" required>
+                    
+                    <label for="lastNameTextInput">Last Name*</label>
+                    <input type="text" id="lastNameTextInput" minlength="1" required>
+                </fieldset>
+                <br>
+
+
+                <fieldset>
+                    <label for="emailAddress">Email Address</label>
+                    <input type="tel" id="emailAddress" minlength="4" placeholder="email@domain.com">
+                </fieldset>
+                <br>
+                <fieldset>
+                    <label for="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phoneNumber" placeholder="###-###-####">
+                </fieldset>
+            
+                <br>
+                <fieldset>
+                    <legend>Preferred Method Of Communication:</legend>
+                    <label for="email">Email</label>
+                    <input type="radio" name="methodOfCommunication" id="email">
+
+                    <label for="text">Text</label>
+                    <input type="radio" name="methodOfCommunication" id="text">
+
+                    <label for="either">Either</label>
+                    <input type="radio" name="methodOfCommunication" id="either">
+                </fieldset>
+
+            </section>
+
+        
+
+            <section id="customerPref">
+                <h2 class="sectionHeader">Preferences</h2>
+
+                <section id="interests">
+
+                    <fieldset>
+                        <legend>Interests</legend>
+                        <input type="checkbox" name="workshops" id="workshops">
+                        <label for="workshops">Workshops</label>
+
+                        <br>
+
+                        <input type="checkbox" name="research" id="research">
+                        <label for="research">Research</label>
+
+                        <br>
+                        
+                        <input type="checkbox" name="giveaways" id="giveaways">
+                        <label for="giveaways">Giveaways</label>
+
+                    </fieldset>
+
+                    <br>
+            </section>
+
+        
+            <fieldset>
+                <legend><label for="inquiryTextBox">Do you have any specific inquiries?</label></legend>
+                <textarea id="inquiryTextBox" minlength="50" placeholder="Requires a minimum of 50 characters and a maximum of 1000" required></textarea>
+            </fieldset>
+
+            <br>
+
+                <fieldset>
+                <label for="referenceSource">Where did you hear about us?</label>
+                    <select name="referenceSource" id="referenceSource">
+                        <option value="" disabled selected hidden>Select A Reference</option>
+                        <option label="Google" value="google">Google</option>
+                        <option label="UMASS Boston" value="umassBoston">UMASS Boston</option>
+                        <option label="Friend/Relative" value="friendRelative">Friend/Relative</option>
+                        <option label="Other" value="other">other</option>
+
+                    </select>
+                </fieldset>
+
+            </section>
+
+            <br>
+            <section id="registrationFormCompleteSection">
+                <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+            </section>
+        </form>
+    </main>
+    
+    <footer id="footerContainer"></footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
